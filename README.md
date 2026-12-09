@@ -64,6 +64,3 @@ install.ps1              elevated local installer
 cleanup.ps1              removes a previous install
 ```
 
-## Author
-
-KiraiEEE
