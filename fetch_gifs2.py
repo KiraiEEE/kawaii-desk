@@ -1,6 +1,6 @@
 import json, os, time, urllib.parse, urllib.request
 
-OUT = r"C:\ProgramData\Windhawk\Engine\ModsWritable\mod-storage\floating-catgirl\gifs"
+OUT = r"C:\ProgramData\Windhawk\Engine\ModsWritable\mod-storage\kawaii-desk\gifs"
 os.makedirs(OUT, exist_ok=True)
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 MAX_BYTES = 6 * 1024 * 1024

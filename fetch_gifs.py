@@ -1,8 +1,8 @@
 import json, os, re, sys, time, urllib.parse, urllib.request
 
-OUT = r"C:\ProgramData\Windhawk\Engine\ModsWritable\mod-storage\floating-catgirl\gifs"
+OUT = r"C:\ProgramData\Windhawk\Engine\ModsWritable\mod-storage\kawaii-desk\gifs"
 FALLBACK = r"C:\Users\KiraiEEE\Desktop\kawaii\catgirl_gifs"
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) FloatingCatgirlMod/1.0"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) KawaiiDeskMod/1.0"
 
 for d in (OUT, FALLBACK):
     try:

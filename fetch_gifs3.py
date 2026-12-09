@@ -2,7 +2,7 @@ import json
 import os
 import urllib.request
 
-OUT = r"C:\ProgramData\Windhawk\Engine\ModsWritable\mod-storage\floating-catgirl\gifs"
+OUT = r"C:\ProgramData\Windhawk\Engine\ModsWritable\mod-storage\kawaii-desk\gifs"
 UA = {
     "User-Agent": "Mozilla/5.0 (Windows NT10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome131.0 Safari/537.36"
