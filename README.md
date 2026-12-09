@@ -1,9 +1,7 @@
 # Kawaii Desk Pet
 
-A floating animated anime girl pet for the Windows desktop, built as a
-[Windhawk](https://windhawk.net) mod. She hovers above your desktop, gently
-bobbing while animating, and cycles through pictures harvested from booru
-imageboards.
+A floating booru GIFs for desktop, built as a
+[Windhawk](https://windhawk.net) mod. 
 
 ## Features
 
