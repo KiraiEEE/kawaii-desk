@@ -3,26 +3,6 @@
 A floating booru GIFs for desktop, built as a
 [Windhawk](https://windhawk.net) mod. 
 
-## Features
-
-- **130 pre-composed animated pictures** (sprite sheets) harvested from
-  safebooru, konachan, yande.re and tbib — girls only, SFW by default
-- **18 settings**: size, opacity, always-on-top, keep-on-screen, floating
-  motion (on/off, amplitude, speed), picture cycling interval, tag filters,
-  NSFW toggle (off by default), and five visual effects
-- **Effects**: fade-in between pictures, gentle wobble, breathing scale,
-  drop shadow, floating hearts — all individually toggleable
-- **Tag filtering**: preferred and negative booru tags narrow the pool;
-  transparent-background pictures are preferred when enabled
-- **Smart placement**: position is remembered across restarts, the pet never
-  overflows the screen edge, and size is automatically capped relative to
-  the monitor
-- **Right-click menu**: next picture, pause, save the picture to
-  `Pictures\KawaiiDeskPet`, open its booru page, exit
-- **Lightweight**: renders directly into the layered window surface with no
-  intermediate copies, only redraws when something actually changed, fixed
-  particle pool, one-time tag parsing
-
 ## Requirements
 
 - Windows 10/11 (x64)
